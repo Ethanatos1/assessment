@@ -1,0 +1,589 @@
+body {
+    text-align: center;
+    background-color: #000000;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 50px;
+    margin-top: 20px;
+}
+
+p {
+    color: #ffffff;
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+a {
+    color: #00ddff;
+    font-size: 24px;
+}
+
+a:active {
+    color: #d400ff;
+}
+
+h2 {
+    color: #ffffff;
+    font-size: 35px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    padding: 0px 40px;
+}
+
+.logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.menu a {
+    color: #f9fafb;
+    text-decoration: none;
+    margin-left: 10px;
+    padding: 14px 20px;
+    font-size: 24px;
+    border-radius: 6px;
+    transition: 0.3s;
+}  
+
+.menu a:hover {
+    color: #120016;
+    background-color: #ffffff
+}
+
+.welcomebanner h1 {
+    color: #ffffff;
+    font-size: 50px;
+    width: 50%;
+    text-align: left;
+    display: inline-block;
+}
+
+.welcomebanner p {
+    color: #ffffff;
+    font-size: 20px;
+    width: 50%;
+    text-align: left;
+    display: inline-block;
+}
+
+.welcomebanner img {
+    width: 800px;
+    height: auto;
+    margin-left: 20px;
+    border-radius: 30px 0px
+}
+
+.welcomebanner table {
+    border-collapse: collapse;
+    background-color: #000000;
+    border-radius: 30px 0px;
+    padding: 0px;
+}
+
+.welcomebanner td {
+    padding: 50px;
+}
+
+.welcomeptext {
+    background-color: #000000;
+    display: inline-block;
+    padding: 20px;
+    border: 3px solid #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #a0a0a0, 0 0 20px #a0a0a0, 0 0 30px #ffffff, 0 0 40px #ffffff;
+}
+
+.welcomeptext p {
+    font-size: 25px;
+    color: #ffffff
+}
+
+.aboutme_box
+{
+    background-color: #000000;
+    width: 300px;
+    height: 400px;
+    margin: 70px;
+    border: 3px solid #ff0000;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 0 10px #ff9999, 0 0 20px #ff9999, 0 0 30px #ff0000, 0 0 40px #ff0000;
+    display: inline-block;
+    text-align: center;
+}
+
+.aboutme_box h2 {
+    color: #ffffff;
+    font-size: 30px
+}
+
+.aboutme_box p {
+    color: #ffffff;
+    font-size: 18px;
+    text-align: center;
+}
+
+.aboutme_box img {
+    width: 275px;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+
+.blender_box
+{
+    background-color: #000000;
+    width: 300px;
+    height: auto;
+    margin: 70px;
+    border: 3px solid #0000ff;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 0 10px #9999ff, 0 0 20px #9999ff, 0 0 30px #0000ff, 0 0 40px #0000ff;
+    display: inline-block;
+}
+
+.blender_box h2 {
+    color: #ffffff;
+    font-size: 30px
+}
+
+.blender_box p {
+    color: #ffffff;
+    font-size: 18px;
+    text-align: center;
+}
+
+.blender_box img {
+    width: 225px;
+    height: auto;
+    margin-top: 20px
+}
+
+.videditing_box
+{
+    background-color: #000000;
+    width: 300px;
+    height: auto;
+    margin: 70px;
+    border: 3px solid #007700;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 0 10px #99ff99, 0 0 20px #99ff99, 0 0 30px #00ff00, 0 0 40px #00ff00;
+    display: inline-block;
+}
+
+.videditing_box h2 {
+    color: #ffffff;
+    font-size: 30px
+}
+
+.videditing_box p {
+    color: #ffffff;
+    font-size: 18px;
+    text-align: center;
+}
+
+.videditing_box img {
+    width: 225px;
+    height: auto;
+    margin-top: 20px;
+}
+
+.musiccomp_box {
+    background-color: #000000;
+    width: 300px;
+    height: auto;
+    margin: 70px;
+    border: 3px solid #ff7700;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 0 10px #ffb45f, 0 0 20px #ffb45f, 0 0 30px #ff8000, 0 0 40px #ff8000;
+    display: inline-block;
+}
+
+.musiccomp_box h2 {
+    color: #ffffff;
+    font-size: 30px
+}
+
+.musiccomp_box p {
+    color: #ffffff;
+    font-size: 18px;
+    text-align: center;
+}
+
+.musiccomp_box img {
+    width: 250px;
+    height: auto;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.contact_box {
+    background-color: #000000;
+    width: 300px;
+    height: auto;
+    margin: 70px;
+    border: 3px solid #bb33ff;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 0 10px #c370ff, 0 0 20px #c370ff, 0 0 30px #aa00ff, 0 0 40px #aa00ff;
+    display: inline-block;
+}   
+
+.contact_box h2 {
+    color: #ffffff;
+    font-size: 30px
+}
+
+.contact_box p {
+    color: #ffffff;
+    font-size: 18px;
+    text-align: center;
+}
+
+.contact_box img {
+    width: 225px;
+    height: auto;
+    margin-top: 20px;
+}
+
+.aboutmelist {
+    display: flex;
+}
+
+.aboutmelist ul {
+    color: #ffffff;
+    font-size: 24px;
+    text-align: left;
+}
+
+.abme {
+    text-align: left;
+}
+
+.art {
+    text-align: left;
+}
+
+.contact {
+    text-align: left;
+}
+
+.music {
+    text-align: left;
+}
+
+.vid {
+    text-align: left;
+}
+
+.musicgal {
+    text-align: center;
+}
+
+.redbox {
+    border: 3px solid #ff0000;
+    box-shadow: 0 0 10px #ffdddd, 0 0 20px #ffdddd, 0 0 30px #ff0000, 0 0 40px #ff0000;
+    border-radius: 15px;
+    padding-left: 35px;
+    margin: 50px;
+}
+
+.bluebox {
+    border: 3px solid #00ddff;
+    box-shadow: 0 0 10px #b1fffe, 0 0 20px #b1fffe, 0 0 30px #00ddff, 0 0 40px #00ddff;
+    border-radius: 15px;
+    padding-left: 35px;
+    margin: 50px;
+}
+
+.greenbox {
+    border: 3px solid #99ff99;
+    box-shadow: 0 0 10px #c9ffc9, 0 0 20px #c9ffc9, 0 0 30px #99ff99, 0 0 40px #99ff99;
+    border-radius: 15px;
+    padding-left: 35px;
+    margin: 50px;
+}
+
+.violetbox {
+    border: 3px solid #b300ff;
+    box-shadow: 0 0 10px #f394ff, 0 0 20px #f394ff, 0 0 30px #b300ff, 0 0 40px #b300ff;
+    border-radius: 15px;
+    padding-left: 35px;
+    margin: 50px;
+}
+
+ul, ol, table {
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.redboxcenter {
+    border: 3px solid #ff0000;
+    box-shadow: 0 0 10px #ffdddd, 0 0 20px #ffdddd, 0 0 30px #ff0000, 0 0 40px #ff0000;
+    border-radius: 15px;
+    padding: 35px;
+    margin: 50px;
+    text-align: center;
+    display: inline-block;
+    width: 500px;
+}
+
+.blueboxcenter {
+    border: 3px solid #00ddff;
+    box-shadow: 0 0 10px #b1fffe, 0 0 20px #b1fffe, 0 0 30px #00ddff, 0 0 40px #00ddff;
+    border-radius: 15px;
+    padding: 35px;
+    margin: 50px;
+    text-align: center;
+    display: inline-block;
+    width: 500px;
+}
+
+.greenboxcenter {
+    border: 3px solid #99ff99;
+    box-shadow: 0 0 10px #c9ffc9, 0 0 20px #c9ffc9, 0 0 30px #99ff99, 0 0 40px #99ff99;
+    border-radius: 15px;
+    padding: 35px;
+    margin: 50px;
+    text-align: center;
+    display: inline-block;
+    width: 500px;
+}
+
+.violetboxcenter {
+    border: 3px solid #b300ff;
+    box-shadow: 0 0 10px #f394ff, 0 0 20px #f394ff, 0 0 30px #b300ff, 0 0 40px #b300ff;
+    border-radius: 15px;
+    padding: 35px;
+    margin: 50px;
+    text-align: center;
+    display: inline-block;
+    width: 500px;
+}
+
+.orangeboxcenter {
+    border: 3px solid #ff7700;
+    box-shadow: 0 0 10px #ffbd52, 0 0 20px #ffbd52, 0 0 30px #ff7700, 0 0 40px #ff7700;
+    border-radius: 15px;
+    padding: 35px;
+    margin: 50px;
+    text-align: center;
+    display: inline-block;
+    width: 500px;
+}
+
+.redboxcenter, .blueboxcenter, .violetboxcenter, .greenboxcenter, .yellowboxcenter a {
+    font-size: 30px; 
+}
+
+.welcomeptext {
+    background-color: #000000;
+    display: inline-block;
+    height: 50px;
+    border: 3px solid #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #a0a0a0, 0 0 20px #a0a0a0, 0 0 30px #ffffff, 0 0 40px #ffffff;
+}
+
+.fineprint p {
+    font-size: 18px;
+}
+
+form {
+    color: #ffffff;
+}
+
+input[type="text"], input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #888  ;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 20px;
+    transition: 0.2s;
+}
+
+input[type="date"] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #888  ;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: 0.2s;
+
+}
+
+input[type="date"]::placeholder {
+  color: #888;
+}
+
+input[type="text"]:hover, input[type="email"]:hover, input[type="password"]:hover, input[type="date"]:hover {
+    transform: scale(1.01);
+}
+
+input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focus {
+    border: 2px solid #9d00bb;
+    outline: none;
+}
+
+input[type="checkbox"] {
+    margin: 10px;
+    transform: scale(2);
+    cursor: pointer;
+    transition: 0.2s
+}
+
+input[type="checkbox"]:hover {
+    transform: scale(2.2);
+}
+
+input[type="checkbox"]:checked {
+    accent-color: #9d00bb;
+}
+
+button[type="reset"] {
+    background-color: #ff8080;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #000000;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 8px 16px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button[type="reset"]:hover {
+    background-color: #ff0000;
+    color: #ffffff;
+}
+
+button[type="submit"] {
+    background-color: #a7ffb4;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #000000;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 8px 16px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button[type="submit"]:hover {
+    background-color: #00b26e;
+    color: #ffffff;
+}
+
+.redboxcentergal {
+    border: 3px solid #ff0000;
+    box-shadow: 0 0 10px #ffdddd, 0 0 20px #ffdddd, 0 0 30px #ff0000, 0 0 40px #ff0000;
+    border-radius: 15px;
+    padding: 35px;
+    margin: 50px;
+    text-align: center;
+    display: inline-block;
+    width: 875px;
+}
+
+.blueboxcentergal {
+    border: 3px solid #00ddff;
+    box-shadow: 0 0 10px #b1fffe, 0 0 20px #b1fffe, 0 0 30px #00ddff, 0 0 40px #00ddff;
+    border-radius: 15px;
+    padding: 35px;
+    margin: 50px;
+    text-align: center;
+    display: inline-block;
+    width: 875px;
+}
+
+.greenboxcentergal {
+    border: 3px solid #99ff99;
+    box-shadow: 0 0 10px #c9ffc9, 0 0 20px #c9ffc9, 0 0 30px #99ff99, 0 0 40px #99ff99;
+    border-radius: 15px;
+    padding: 35px;
+    margin: 50px;
+    text-align: center;
+    display: inline-block;
+    width: 875px;
+}
+
+.violetboxcentergal {
+    border: 3px solid #b300ff;
+    box-shadow: 0 0 10px #f394ff, 0 0 20px #f394ff, 0 0 30px #b300ff, 0 0 40px #b300ff;
+    border-radius: 15px;
+    padding: 35px;
+    margin: 50px;
+    text-align: center;
+    display: inline-block;
+    width: 875px;
+}
+
+.orangeboxcentergal {
+    border: 3px solid #ff7700;
+    box-shadow: 0 0 10px #ffbd52, 0 0 20px #ffbd52, 0 0 30px #ff7700, 0 0 40px #ff7700;
+    border-radius: 15px;
+    padding: 35px;
+    margin: 50px;
+    text-align: center;
+    display: inline-block;
+    width: 875px;
+}
+
+.redboxcentergal, .blueboxcentergal, .violetboxcentergal, .greenboxcentergal, .yellowboxcentergal a {
+    font-size: 30px; 
+}
+
+.redboxcentercont {
+    border: 3px solid #ff0000;
+    box-shadow: 0 0 10px #ffdddd, 0 0 20px #ffdddd, 0 0 30px #ff0000, 0 0 40px #ff0000;
+    border-radius: 15px;
+    padding: 35px;
+    margin: 50px;
+    text-align: center;
+    display: inline-block;
+    width: 500px;
+}
+
+.greenboxcentercont {
+    border: 3px solid #99ff99;
+    box-shadow: 0 0 10px #c9ffc9, 0 0 20px #c9ffc9, 0 0 30px #99ff99, 0 0 40px #99ff99;
+    border-radius: 15px;
+    padding: 35px;
+    margin: 50px;
+    text-align: center;
+    display: inline-block;
+    width: 500px;
+    vertical-align: top;
+}
+
+.greenboxcentercont table {
+    padding-left: 75px;
+}
